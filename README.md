@@ -1,7 +1,20 @@
-# Voyger-Travel-Website-Landing-Page
-This is a travel website landing page made using html, css and javascript <br>
+# Long Drop
 
+a waterfall walk website where the camera follows the water down as you scroll It works on phones and computers.
 
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-  # <div><img src="preview/pic-preview1.JPG"></div>
-  # <div>Live Website Link : https://voyger.herokuapp.com/</div>
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Voyager travel landing page, https://voyger.herokuapp.com/ The page, styles and scripts were rewritten; the images come from the original.

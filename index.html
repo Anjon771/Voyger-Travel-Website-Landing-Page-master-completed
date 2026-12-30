@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long Drop | Hear it first</title>
+<meta name="description" content="A waterfall walk page where the camera follows the water all the way down as you scroll.">
+<link rel="icon" href="img/brim.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Long Drop</a>
+  <nav aria-label="Main"><a href="#make">The drop</a><a href="#menu">Walks</a><a href="#about">Wet feet</a><a href="#find">Meet</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<video class="far" autoplay muted loop playsinline poster="img/edge.webp" aria-label="A wide waterfall seen from above"><source src="img/fall.mp4" type="video/mp4"></video><i class="dim"></i>
+  <h1><span><i>Hear it</i></span> <span><i>first</i></span></h1>
+  <div class="say"><p>Eight short walks around one very tall waterfall. You will get wet on six of them.</p><a class="btn" href="#menu">See the walks</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="lens"><canvas id="cv" width="720" height="720"></canvas><b id="mt">0 m</b><i class="gauge"><i></i></i></div></div>
+  <div><h2>One hundred metres down</h2><ol id="steps">
+    <li><h3>The edge</h3><p>Quiet river, green leaves, then nothing under it.</p></li>
+    <li><h3>The curtain</h3><p>The water splits in thirty threads.</p></li>
+    <li><h3>The noise</h3><p>You stop talking. You just point.</p></li>
+    <li><h3>The stones</h3><p>It lands, sighs, and becomes a normal river again.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">The walks</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Bring other socks</h2><p class="rise">Everybody brings a raincoat. Nobody brings other socks. Put them in a plastic bag, put the bag in another bag.</p><p class="rise">At the bottom there is a man with a stove and very sweet tea. He sells socks too.</p></div>
+  <div class="pic2 rise"><img src="img/whole.webp" alt="A wide waterfall in many white threads between green rocks" width="1300" height="731" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/stones.webp" alt="Water runs between dark stones at the foot of the fall" width="900" height="600" loading="lazy"></div>
+  <div><h2 class="rise">Meet at the big tree</h2><p class="rise">Every walk starts at seven, before the buses. Ask anyone in the village for the big tree. There are four. It is the biggest one.</p><p class="rise"><a class="btn" href="#menu">Choose a walk</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(23vw,368px)"><span style="--i:0">S</span><span style="--i:1">p</span><span style="--i:2">l</span><span style="--i:3">a</span><span style="--i:4">s</span><span style="--i:5">h</span></p><div class="wrap foot"><p>Your socks are still wet.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your walks</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Ask for a day</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
